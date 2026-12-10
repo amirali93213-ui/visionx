@@ -1,0 +1,722 @@
+[
+  {
+    "id": "l01_v01",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "nature",
+    "phonetic": "/ˈneɪtʃər/",
+    "pos": "noun",
+    "meaning": "طبیعت",
+    "options": [
+      "طبیعت",
+      "آلودگی",
+      "پناهگاه",
+      "آب‌وهوا"
+    ],
+    "correct": 0,
+    "example": "We should protect nature for future generations.",
+    "collocation_or_synonym": "natural world; دنیای طبیعی"
+  },
+  {
+    "id": "l01_v02",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "endangered",
+    "phonetic": "/ɪnˈdeɪndʒərd/",
+    "pos": "adjective",
+    "meaning": "در معرض خطر",
+    "options": [
+      "در معرض خطر",
+      "اهلی",
+      "فراوان",
+      "بی‌ضرر"
+    ],
+    "correct": 0,
+    "example": "The Persian leopard is an endangered animal.",
+    "collocation_or_synonym": "at risk of extinction; در خطر انقراض"
+  },
+  {
+    "id": "l01_v03",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "species",
+    "phonetic": "/ˈspiːʃiːz/",
+    "pos": "noun",
+    "meaning": "گونه",
+    "options": [
+      "گونه",
+      "قفس",
+      "جنگل",
+      "شکارچی"
+    ],
+    "correct": 0,
+    "example": "Many species live in this forest.",
+    "collocation_or_synonym": "a kind or type of living thing; نوع جاندار"
+  },
+  {
+    "id": "l01_v04",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "protect",
+    "phonetic": "/prəˈtekt/",
+    "pos": "verb",
+    "meaning": "محافظت کردن",
+    "options": [
+      "محافظت کردن",
+      "آلوده کردن",
+      "شکار کردن",
+      "ناپدید شدن"
+    ],
+    "correct": 0,
+    "example": "People can help protect wild animals.",
+    "collocation_or_synonym": "keep safe; مراقبت کردن"
+  },
+  {
+    "id": "l01_v05",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪrənmənt/",
+    "pos": "noun",
+    "meaning": "محیط زیست",
+    "options": [
+      "محیط زیست",
+      "آزمایشگاه",
+      "کشاورزی",
+      "آبشار"
+    ],
+    "correct": 0,
+    "example": "Pollution is harmful to the environment.",
+    "collocation_or_synonym": "the natural world around us; طبیعت پیرامون ما"
+  },
+  {
+    "id": "l01_v06",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "pollution",
+    "phonetic": "/pəˈluːʃən/",
+    "pos": "noun",
+    "meaning": "آلودگی",
+    "options": [
+      "آلودگی",
+      "پاکیزگی",
+      "حفاظت",
+      "بارندگی"
+    ],
+    "correct": 0,
+    "example": "Air pollution can make it hard to breathe.",
+    "collocation_or_synonym": "contamination; آلوده‌شدن محیط"
+  },
+  {
+    "id": "l01_v07",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "destroy",
+    "phonetic": "/dɪˈstrɔɪ/",
+    "pos": "verb",
+    "meaning": "نابود کردن",
+    "options": [
+      "نابود کردن",
+      "ساختن",
+      "نگهداری کردن",
+      "کشف کردن"
+    ],
+    "correct": 0,
+    "example": "A fire can destroy the homes of wild animals.",
+    "collocation_or_synonym": "damage completely; ویران کردن"
+  },
+  {
+    "id": "l01_v08",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "extinct",
+    "phonetic": "/ɪkˈstɪŋkt/",
+    "pos": "adjective",
+    "meaning": "منقرض‌شده",
+    "options": [
+      "منقرض‌شده",
+      "در حال رشد",
+      "کمیاب",
+      "مهاجر"
+    ],
+    "correct": 0,
+    "example": "Dinosaurs are extinct animals.",
+    "collocation_or_synonym": "no longer living anywhere; ازبین‌رفته"
+  },
+  {
+    "id": "l01_v09",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "wildlife",
+    "phonetic": "/ˈwaɪldlaɪf/",
+    "pos": "noun",
+    "meaning": "حیات وحش",
+    "options": [
+      "حیات وحش",
+      "جانور خانگی",
+      "گیاه دارویی",
+      "آبزی‌پروری"
+    ],
+    "correct": 0,
+    "example": "The national park is home to a lot of wildlife.",
+    "collocation_or_synonym": "wild animals and plants; جانوران و گیاهان وحشی"
+  },
+  {
+    "id": "l01_v10",
+    "lesson": 1,
+    "lesson_title": "Saving Nature",
+    "word": "volunteer",
+    "phonetic": "/ˌvɑːlənˈtɪr/",
+    "pos": "noun",
+    "meaning": "داوطلب",
+    "options": [
+      "داوطلب",
+      "دانشمند",
+      "مسافر",
+      "کشاورز"
+    ],
+    "correct": 0,
+    "example": "A volunteer helped clean the beach.",
+    "collocation_or_synonym": "a person who freely offers help; داوطلبانه کمک‌کننده"
+  },
+  {
+    "id": "l02_v01",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "creation",
+    "phonetic": "/kriˈeɪʃən/",
+    "pos": "noun",
+    "meaning": "آفرینش",
+    "options": [
+      "آفرینش",
+      "ویرانی",
+      "اختراع",
+      "سفر"
+    ],
+    "correct": 0,
+    "example": "The beauty of creation can be seen in the oceans.",
+    "collocation_or_synonym": "the act or result of creating; خلقت"
+  },
+  {
+    "id": "l02_v02",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "creature",
+    "phonetic": "/ˈkriːtʃər/",
+    "pos": "noun",
+    "meaning": "موجود زنده",
+    "options": [
+      "موجود زنده",
+      "ابزار",
+      "منظره",
+      "سیاره"
+    ],
+    "correct": 0,
+    "example": "The blue whale is a remarkable sea creature.",
+    "collocation_or_synonym": "a living being; جاندار"
+  },
+  {
+    "id": "l02_v03",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "huge",
+    "phonetic": "/hjuːdʒ/",
+    "pos": "adjective",
+    "meaning": "بسیار بزرگ",
+    "options": [
+      "بسیار بزرگ",
+      "بسیار کوچک",
+      "کم‌عمق",
+      "خطرناک"
+    ],
+    "correct": 0,
+    "example": "A blue whale is a huge animal.",
+    "collocation_or_synonym": "very large; عظیم"
+  },
+  {
+    "id": "l02_v04",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "tiny",
+    "phonetic": "/ˈtaɪni/",
+    "pos": "adjective",
+    "meaning": "بسیار کوچک",
+    "options": [
+      "بسیار کوچک",
+      "بسیار سنگین",
+      "دور",
+      "قدیمی"
+    ],
+    "correct": 0,
+    "example": "Some insects are tiny but very interesting.",
+    "collocation_or_synonym": "very small; ریز"
+  },
+  {
+    "id": "l02_v05",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "surface",
+    "phonetic": "/ˈsɜːrfɪs/",
+    "pos": "noun",
+    "meaning": "سطح",
+    "options": [
+      "سطح",
+      "عمق",
+      "ساحل",
+      "پوسته"
+    ],
+    "correct": 0,
+    "example": "The fish came up to the surface of the water.",
+    "collocation_or_synonym": "the outside or top layer; رویه"
+  },
+  {
+    "id": "l02_v06",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "ocean",
+    "phonetic": "/ˈoʊʃən/",
+    "pos": "noun",
+    "meaning": "اقیانوس",
+    "options": [
+      "اقیانوس",
+      "رودخانه",
+      "دریاچه",
+      "آبشار"
+    ],
+    "correct": 0,
+    "example": "The ocean is home to many different animals.",
+    "collocation_or_synonym": "a very large area of salt water; دریای پهناور"
+  },
+  {
+    "id": "l02_v07",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "desert",
+    "phonetic": "/ˈdezərt/",
+    "pos": "noun",
+    "meaning": "بیابان",
+    "options": [
+      "بیابان",
+      "جنگل",
+      "جزیره",
+      "دشت کشاورزی"
+    ],
+    "correct": 0,
+    "example": "Few plants can live in a very dry desert.",
+    "collocation_or_synonym": "a very dry region; ناحیهٔ خشک"
+  },
+  {
+    "id": "l02_v08",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "planet",
+    "phonetic": "/ˈplænɪt/",
+    "pos": "noun",
+    "meaning": "سیاره",
+    "options": [
+      "سیاره",
+      "ستاره",
+      "قمر",
+      "کهکشان"
+    ],
+    "correct": 0,
+    "example": "Earth is the only planet we know as our home.",
+    "collocation_or_synonym": "a large body that moves around a star; جرم آسمانی"
+  },
+  {
+    "id": "l02_v09",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "oxygen",
+    "phonetic": "/ˈɑːksɪdʒən/",
+    "pos": "noun",
+    "meaning": "اکسیژن",
+    "options": [
+      "اکسیژن",
+      "کربن",
+      "بخار",
+      "نیتروژن"
+    ],
+    "correct": 0,
+    "example": "People and animals need oxygen to live.",
+    "collocation_or_synonym": "the gas needed for breathing; گاز لازم برای تنفس"
+  },
+  {
+    "id": "l02_v10",
+    "lesson": 2,
+    "lesson_title": "Wonders of Creation",
+    "word": "insect",
+    "phonetic": "/ˈɪnsekt/",
+    "pos": "noun",
+    "meaning": "حشره",
+    "options": [
+      "حشره",
+      "پستاندار",
+      "پرنده",
+      "خزنده"
+    ],
+    "correct": 0,
+    "example": "An ant is a small insect that lives in a group.",
+    "collocation_or_synonym": "a small six-legged animal; جانور شش‌پا"
+  },
+  {
+    "id": "l03_v01",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "knowledge",
+    "phonetic": "/ˈnɑːlɪdʒ/",
+    "pos": "noun",
+    "meaning": "دانش",
+    "options": [
+      "دانش",
+      "فراموشی",
+      "آزمایش",
+      "مهارت بدنی"
+    ],
+    "correct": 0,
+    "example": "Knowledge helps people understand the world.",
+    "collocation_or_synonym": "understanding gained through learning; آگاهی"
+  },
+  {
+    "id": "l03_v02",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "discover",
+    "phonetic": "/dɪˈskʌvər/",
+    "pos": "verb",
+    "meaning": "کشف کردن",
+    "options": [
+      "کشف کردن",
+      "فراموش کردن",
+      "تدریس کردن",
+      "پنهان کردن"
+    ],
+    "correct": 0,
+    "example": "Scientists discover new things by asking questions.",
+    "collocation_or_synonym": "find something for the first time; پی‌بردن به"
+  },
+  {
+    "id": "l03_v03",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "scientist",
+    "phonetic": "/ˈsaɪəntɪst/",
+    "pos": "noun",
+    "meaning": "دانشمند",
+    "options": [
+      "دانشمند",
+      "مخترع",
+      "نویسنده",
+      "مسافر"
+    ],
+    "correct": 0,
+    "example": "A scientist studies the natural world.",
+    "collocation_or_synonym": "a person who studies science; پژوهشگر علوم"
+  },
+  {
+    "id": "l03_v04",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "experiment",
+    "phonetic": "/ɪkˈsperɪmənt/",
+    "pos": "noun",
+    "meaning": "آزمایش",
+    "options": [
+      "آزمایش",
+      "اختراع",
+      "سفر",
+      "تجربهٔ روزمره"
+    ],
+    "correct": 0,
+    "example": "The students did an experiment in the science class.",
+    "collocation_or_synonym": "a scientific test; آزمون علمی"
+  },
+  {
+    "id": "l03_v05",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "invent",
+    "phonetic": "/ɪnˈvent/",
+    "pos": "verb",
+    "meaning": "اختراع کردن",
+    "options": [
+      "اختراع کردن",
+      "کشف کردن",
+      "آموختن",
+      "اندازه‌گیری کردن"
+    ],
+    "correct": 0,
+    "example": "People invent tools to solve problems.",
+    "collocation_or_synonym": "create something new; چیزی تازه ساختن"
+  },
+  {
+    "id": "l03_v06",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "ancient",
+    "phonetic": "/ˈeɪnʃənt/",
+    "pos": "adjective",
+    "meaning": "باستانی",
+    "options": [
+      "باستانی",
+      "امروزی",
+      "آینده‌نگر",
+      "ناشناخته"
+    ],
+    "correct": 0,
+    "example": "We can learn from the writings of ancient people.",
+    "collocation_or_synonym": "very old; کهن"
+  },
+  {
+    "id": "l03_v07",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "research",
+    "phonetic": "/ˈriːsɜːrtʃ/",
+    "pos": "noun",
+    "meaning": "پژوهش",
+    "options": [
+      "پژوهش",
+      "سفر",
+      "گفت‌وگو",
+      "آموزش"
+    ],
+    "correct": 0,
+    "example": "The team did research about the human brain.",
+    "collocation_or_synonym": "careful study to learn facts; بررسی علمی"
+  },
+  {
+    "id": "l03_v08",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "wise",
+    "phonetic": "/waɪz/",
+    "pos": "adjective",
+    "meaning": "خردمند",
+    "options": [
+      "خردمند",
+      "تنبل",
+      "کنجکاو",
+      "بی‌تجربه"
+    ],
+    "correct": 0,
+    "example": "A wise person thinks carefully before making a decision.",
+    "collocation_or_synonym": "showing good judgment; دانا"
+  },
+  {
+    "id": "l03_v09",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "educate",
+    "phonetic": "/ˈedʒukeɪt/",
+    "pos": "verb",
+    "meaning": "آموزش دادن",
+    "options": [
+      "آموزش دادن",
+      "سرگرم کردن",
+      "کشف کردن",
+      "تنبیه کردن"
+    ],
+    "correct": 0,
+    "example": "Books educate us and help us gain knowledge.",
+    "collocation_or_synonym": "teach or develop knowledge; تعلیم دادن"
+  },
+  {
+    "id": "l03_v10",
+    "lesson": 3,
+    "lesson_title": "The Value of Knowledge",
+    "word": "learn",
+    "phonetic": "/lɜːrn/",
+    "pos": "verb",
+    "meaning": "یاد گرفتن",
+    "options": [
+      "یاد گرفتن",
+      "فراموش کردن",
+      "اختراع کردن",
+      "آزمایش کردن"
+    ],
+    "correct": 0,
+    "example": "We learn new ideas by reading and asking questions.",
+    "collocation_or_synonym": "gain knowledge or skill; آموختن"
+  },
+  {
+    "id": "l04_v01",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "travel",
+    "phonetic": "/ˈtrævəl/",
+    "pos": "verb",
+    "meaning": "سفر کردن",
+    "options": [
+      "سفر کردن",
+      "اقامت کردن",
+      "راهنمایی کردن",
+      "بازگشتن"
+    ],
+    "correct": 0,
+    "example": "Many people travel to see new places.",
+    "collocation_or_synonym": "go from place to place; مسافرت کردن"
+  },
+  {
+    "id": "l04_v02",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "journey",
+    "phonetic": "/ˈdʒɜːrni/",
+    "pos": "noun",
+    "meaning": "سفر",
+    "options": [
+      "سفر",
+      "مقصد",
+      "گذرنامه",
+      "بلیط"
+    ],
+    "correct": 0,
+    "example": "Their journey across the country took two days.",
+    "collocation_or_synonym": "a trip from one place to another; مسافرت"
+  },
+  {
+    "id": "l04_v03",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "destination",
+    "phonetic": "/ˌdestɪˈneɪʃən/",
+    "pos": "noun",
+    "meaning": "مقصد",
+    "options": [
+      "مقصد",
+      "مبدأ",
+      "مسافر",
+      "وسیلهٔ نقلیه"
+    ],
+    "correct": 0,
+    "example": "Our final destination is a small village by the sea.",
+    "collocation_or_synonym": "the place someone is going to; جای موردنظر"
+  },
+  {
+    "id": "l04_v04",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "passenger",
+    "phonetic": "/ˈpæsɪndʒər/",
+    "pos": "noun",
+    "meaning": "مسافر",
+    "options": [
+      "مسافر",
+      "راننده",
+      "راهنما",
+      "مهماندار"
+    ],
+    "correct": 0,
+    "example": "Every passenger must wear a seat belt.",
+    "collocation_or_synonym": "a person traveling in a vehicle; سرنشین"
+  },
+  {
+    "id": "l04_v05",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "tourist",
+    "phonetic": "/ˈtʊrɪst/",
+    "pos": "noun",
+    "meaning": "گردشگر",
+    "options": [
+      "گردشگر",
+      "مترجم",
+      "راننده",
+      "فروشنده"
+    ],
+    "correct": 0,
+    "example": "The tourist took photos of the old bridge.",
+    "collocation_or_synonym": "a person visiting places for pleasure; بازدیدکننده"
+  },
+  {
+    "id": "l04_v06",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "foreign",
+    "phonetic": "/ˈfɔːrən/",
+    "pos": "adjective",
+    "meaning": "خارجی",
+    "options": [
+      "خارجی",
+      "محلی",
+      "تاریخی",
+      "آرام"
+    ],
+    "correct": 0,
+    "example": "She wants to visit a foreign country one day.",
+    "collocation_or_synonym": "from another country; غیربومی"
+  },
+  {
+    "id": "l04_v07",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "arrive",
+    "phonetic": "/əˈraɪv/",
+    "pos": "verb",
+    "meaning": "رسیدن",
+    "options": [
+      "رسیدن",
+      "حرکت کردن",
+      "گم شدن",
+      "رزرو کردن"
+    ],
+    "correct": 0,
+    "example": "We will arrive at the airport early in the morning.",
+    "collocation_or_synonym": "reach a place; وارد شدن"
+  },
+  {
+    "id": "l04_v08",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "guide",
+    "phonetic": "/ɡaɪd/",
+    "pos": "noun",
+    "meaning": "راهنما",
+    "options": [
+      "راهنما",
+      "مسافر",
+      "راننده",
+      "نقشه"
+    ],
+    "correct": 0,
+    "example": "Our guide told us about the history of the city.",
+    "collocation_or_synonym": "a person who shows visitors around; راهنمای گردشگری"
+  },
+  {
+    "id": "l04_v09",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "passport",
+    "phonetic": "/ˈpæspɔːrt/",
+    "pos": "noun",
+    "meaning": "گذرنامه",
+    "options": [
+      "گذرنامه",
+      "بلیط",
+      "چمدان",
+      "نقشه"
+    ],
+    "correct": 0,
+    "example": "You need a passport to travel to many countries.",
+    "collocation_or_synonym": "official travel document; مدرک سفر"
+  },
+  {
+    "id": "l04_v10",
+    "lesson": 4,
+    "lesson_title": "Traveling the World",
+    "word": "experience",
+    "phonetic": "/ɪkˈspɪriəns/",
+    "pos": "noun",
+    "meaning": "تجربه",
+    "options": [
+      "تجربه",
+      "مقصد",
+      "وسیله",
+      "رزرو"
+    ],
+    "correct": 0,
+    "example": "Traveling with my family was a wonderful experience.",
+    "collocation_or_synonym": "something that happens to you; پیشامد یا آگاهی حاصل از آن"
+  }
+]

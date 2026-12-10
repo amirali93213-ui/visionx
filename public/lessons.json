@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Saving Nature",
+    "fa": "حفاظت از طبیعت",
+    "grammar": "Future with will · Singular and plural nouns",
+    "grammarFa": "آینده با will و اسم مفرد و جمع",
+    "rule": "Use will + base verb for future decisions and predictions. Add -s/-es to most plural nouns.",
+    "examples": [
+      "We will protect the forests.",
+      "A bird lives here; many birds live here."
+    ],
+    "reading": "Nature is our home. People will plant more trees and protect animals. A clean river gives water to many villages. We can all help by using less plastic."
+  },
+  {
+    "id": 2,
+    "title": "Wonders of Creation",
+    "fa": "شگفتی‌های آفرینش",
+    "grammar": "Adjectives: comparative, superlative, types",
+    "grammarFa": "صفت‌ها: تفضیلی، عالی و انواع",
+    "rule": "Compare two with -er / more + adjective + than. For the top in a group use the + -est / most. Adjectives describe nouns.",
+    "examples": [
+      "A whale is larger than a dolphin.",
+      "The blue whale is the largest animal."
+    ],
+    "reading": "The world is full of wonders. Some mountains are higher than hills. The tallest trees give homes to birds, while tiny insects show us how amazing creation can be."
+  },
+  {
+    "id": 3,
+    "title": "The Value of Knowledge",
+    "fa": "ارزش دانش",
+    "grammar": "Past Progressive · Reflexive pronouns",
+    "grammarFa": "گذشته استمراری و ضمایر انعکاسی",
+    "rule": "Past progressive = was/were + verb-ing. Reflexive pronouns: myself, yourself, himself, herself, itself, ourselves, yourselves, themselves.",
+    "examples": [
+      "I was reading when the lights went out.",
+      "She taught herself English."
+    ],
+    "reading": "Knowledge helps people understand the world. While Mina was studying, her brother was doing an experiment. He prepared himself carefully and learned an important lesson."
+  },
+  {
+    "id": 4,
+    "title": "Traveling the World",
+    "fa": "سفر به دور دنیا",
+    "grammar": "Modals: can, may, must, should · Adverbs",
+    "grammarFa": "افعال وجهی و قیدها",
+    "rule": "Modal + base verb: can (ability), may (permission/possibility), must (necessity), should (advice). Adverbs often describe how an action happens.",
+    "examples": [
+      "You should travel safely.",
+      "Visitors must speak quietly in the museum."
+    ],
+    "reading": "Traveling is a good way to learn about people. You can visit new places and may discover local traditions. You must respect local rules, and you should speak politely."
+  }
+]
